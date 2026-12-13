@@ -156,3 +156,15 @@ Computer Science Undergraduate | Cybersecurity and Data Analytics Enthusiast
 ## Acknowledgement
 
 UCI Machine Learning Repository for providing the Phishing Websites dataset.
+
+## Dataset Attribution and License
+
+- **Original Dataset:** Phishing Websites
+- **Authors:** Rami Mohammad and Lee McCluskey
+- **Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/327/phishing+websites)
+- **DOI:** https://doi.org/10.24432/C51W2X
+- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The original dataset was processed and converted into CSV format for exploratory data analysis, statistical analysis, and visualization.
+
+Full credit for the original dataset belongs to its respective creators.
